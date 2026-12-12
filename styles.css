@@ -365,6 +365,11 @@ section { padding-block: clamp(72px, 10vw, 136px); }
 .names li { padding: 22px 0; border-bottom: 1px solid var(--rule); font-weight: 700; font-stretch: 112%; font-size: 1.125rem; color: var(--ink-3); }
 @media (max-width: 760px) { .names { grid-template-columns: 1fr 1fr; } }
 
+.airlines { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border-top: 3px solid var(--maroon); }
+.airlines li { background: #fff; display: flex; align-items: center; justify-content: center; padding: 28px 20px; min-height: 96px; }
+.airlines img { max-width: 100%; max-height: 42px; width: auto; height: auto; object-fit: contain; }
+@media (max-width: 760px) { .airlines { grid-template-columns: repeat(2, 1fr); } }
+
 /* FAQ */
 .faq { border-top: 3px solid var(--maroon); }
 .faq details { border-bottom: 1px solid var(--rule); }
